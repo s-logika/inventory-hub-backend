@@ -1,7 +1,6 @@
 from app.extensions import db
 from app.utils import utc_now
 
-
 class Sale(db.Model):
     __tablename__ = "sales"
 
