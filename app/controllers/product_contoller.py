@@ -3,7 +3,6 @@ from flask import jsonify, request
 from app.extensions import db
 from app.models.product_model import Product
 
-
 def _validate_create_payload(data):
     errors = []
     if not data:
