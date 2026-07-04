@@ -6,7 +6,6 @@ from app.models.product_model import Product
 from app.models.sale_model import Sale
 from app.models.sale_item_model import SaleItem
 
-
 def get_dashboard():
     try:
         total_revenue = db.session.query(func.sum(Sale.total_amount)).scalar() or 0.0
