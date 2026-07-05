@@ -3,6 +3,7 @@ from flask import jsonify
 from flask_jwt_extended import verify_jwt_in_request, current_user
 
 
+
 def roles_required(*roles):
     """Decorator to restrict route access to specific user roles."""
     def decorator(fn):
